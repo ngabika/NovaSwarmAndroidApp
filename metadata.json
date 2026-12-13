@@ -1,0 +1,6 @@
+{
+  "name": "NovaSwarm",
+  "description": "Biztonságos Android vezérlőkliens a NovaSwarm API-hoz: QR-párosítás, Ed25519 aláírás, biometria és vészleállítás.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

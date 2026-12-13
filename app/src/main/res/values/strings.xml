@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">NovaSwarm</string>
+    <string name="widget_description">NovaSwarm állapotsor és azonnali vészleállítás</string>
+    <string name="qs_tile_label">Vészleáll.</string>
+    <string name="notif_channel_approvals">Jóváhagyási kérések</string>
+    <string name="notif_channel_approvals_desc">Függő műveleti jóváhagyások és biztonsági riasztások a NovaSwarm szervertől</string>
+    <string name="notif_channel_emergency">Vészleállítás és lockdown</string>
+    <string name="notif_channel_emergency_desc">Kritikus rendszerleállítási és lockdown értesítések</string>
+    <string name="action_approve">Jóváhagy</string>
+    <string name="action_reject">Elutasít</string>
+    <string name="action_emergency_stop">Vészleállítás</string>
+    <string name="share_label">Megosztás NovaSwarmba</string>
+    <string name="cd_back">Vissza</string>
+    <string name="cd_emergency_stop">Azonnali vészleállítás aktiválása</string>
+    <string name="cd_refresh">Frissítés</string>
+    <string name="cd_pair_qr">QR-kód beolvasása párosításhoz</string>
+</resources>
